@@ -1,0 +1,31 @@
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; font: 17px/1.65 system-ui, sans-serif; color: #233044; background: #f5f7fb; }
+.container { width: min(100% - 3rem, 56rem); margin-inline: auto; }
+.hero { background: #14243e; color: #fff; padding: 4rem 0 2.8rem; }
+.eyebrow { color: #4264a0; font-size: .75rem; font-weight: 750; letter-spacing: .14em; margin: 0 0 .5rem; }
+.hero .eyebrow { color: #a8c9ff; }
+h1 { font-size: clamp(2.4rem, 7vw, 4.5rem); line-height: 1.05; letter-spacing: -.055em; margin: .65rem 0; overflow-wrap: anywhere; }
+h1 span { color: #8cc7ff; }
+.hero p:not(.eyebrow) { color: #d4e1f7; margin: 1rem 0 1.8rem; }
+nav { display: flex; gap: .75rem; flex-wrap: wrap; }
+nav a { color: white; text-decoration: none; border: 1px solid #657a9b; padding: .45rem 1rem; border-radius: .4rem; }
+main { padding: 2.6rem 0 3rem; }
+section + section { margin-top: 2.5rem; }
+h2 { font-size: 1.9rem; letter-spacing: -.035em; line-height: 1.2; margin: .45rem 0 .8rem; color: #14243e; }
+section > p:not(.eyebrow) { max-width: 70ch; margin: 0; }
+.card { display: flex; gap: 1.4rem; align-items: center; padding: 1.5rem; background: #fff; border: 1px solid #dbe2ee; border-radius: 1rem; box-shadow: 0 8px 24px #14243e08; }
+.project-mark { display: grid; place-items: center; background: #e8efff; color: #304f91; font-size: 2rem; font-weight: 800; border-radius: .75rem; width: 7rem; min-height: 7rem; flex: 0 0 7rem; letter-spacing: -.04em; }
+.project-copy { min-width: 0; }
+.tag { font-size: .7rem; font-weight: 750; color: #4264a0; letter-spacing: .09em; margin: 0; }
+h3 { margin: .2rem 0 .4rem; color: #14243e; font-size: 1.45rem; }
+.project-copy > p:last-child { margin: 0; overflow-wrap: anywhere; }
+footer { border-top: 1px solid #dbe2ee; color: #4b5c72; padding: 1.2rem 0; font-size: .85rem; }
+:focus-visible { outline: 3px solid #77a9f5; outline-offset: 4px; }
+@media (max-width: 600px) {
+  .container { width: calc(100% - 2rem); }
+  .hero { padding: 2.5rem 0 2rem; }
+  main { padding: 2rem 0; }
+  .card { flex-direction: column; align-items: stretch; padding: 1rem; gap: 1rem; }
+  .project-mark { width: 100%; min-height: 5rem; flex-basis: auto; }
+}
